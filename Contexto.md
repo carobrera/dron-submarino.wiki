@@ -10,3 +10,4 @@ La vida marina se ha visto afectada de manera muy drástica debido a los seres h
 * Poder capturar imágenes y videos bajo el agua.
 
 **ALCANCE**
+Este proyecto esta diseñado para aquellas personas que necesiten herramientas para la exploración submarina con bajo presupuesto y que requieran un prototipo modular que se adapte a sus necesidades especificas, adicionalmente se puede proporcionar al prototipo herramientas de inteligencia artificial para grupos de trabajos limitados que permita de esa forma optimizar su flujo de trabajo.
