@@ -12,3 +12,5 @@
 **Referentes**
 * Raspberry Pi submarine rov 
 https://descubrearduino.com/dron-submarino-raspberry-pi/
+* Control de Motores de CD con Módulo L298N y Raspberry PI 3 
+https://youtu.be/6LgFIlpOSJg?si=pSxh4hWZb0ACXow8
