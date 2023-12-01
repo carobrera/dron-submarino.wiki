@@ -10,3 +10,5 @@
 
 
 **Referentes**
+* Raspberry Pi submarine rov 
+https://descubrearduino.com/dron-submarino-raspberry-pi/
